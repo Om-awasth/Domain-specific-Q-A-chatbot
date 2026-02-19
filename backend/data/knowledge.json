@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pf-1",
+    "domain": "programming-fundamentals",
+    "title": "Programming fundamentals overview",
+    "content": "Programming fundamentals include variables, data types, operators, conditionals, loops, functions, and modular code structure. Strong fundamentals improve debugging and problem solving in any language."
+  },
+  {
+    "id": "pf-2",
+    "domain": "programming-fundamentals",
+    "title": "C C++ and Java basics",
+    "content": "C and C++ focus on manual memory concepts and performance. Java emphasizes object oriented design with JVM portability. Core beginner topics include syntax, control flow, functions or methods, arrays, and classes."
+  },
+  {
+    "id": "pf-3",
+    "domain": "programming-fundamentals",
+    "title": "Python and OOP basics",
+    "content": "Python basics include indentation, lists, dictionaries, loops, and functions. OOP concepts include class, object, encapsulation, inheritance, and polymorphism. Start with small programs and add error handling."
+  },
+  {
+    "id": "pf-4",
+    "domain": "programming-fundamentals",
+    "title": "DSA essentials",
+    "content": "Data Structures and Algorithms means organizing data and solving problems efficiently. Common structures include arrays, linked lists, stacks, queues, trees, and graphs. Measure solutions using time and space complexity."
+  },
+  {
+    "id": "pf-5",
+    "domain": "programming-fundamentals",
+    "title": "Web development core concepts",
+    "content": "Web fundamentals include semantic HTML, CSS layout and responsive design, JavaScript basics, React component thinking, and Node.js API development. Accessibility and clear UX should be built from the start."
+  },
+  {
+    "id": "pf-6",
+    "domain": "programming-fundamentals",
+    "title": "Git and developer tools basics",
+    "content": "Use Git for version control with commands like status, add, commit, pull, push, and branch. A common GitHub workflow uses feature branches, pull requests, code review, and merge to main after checks pass."
+  },
+  {
+    "id": "ai-1",
+    "domain": "artificial-intelligence-and-emerging-tech",
+    "title": "AI basics",
+    "content": "Artificial Intelligence is the broader field of systems that perform tasks requiring human-like intelligence. Machine learning is a subset where models learn from data, and deep learning uses layered neural networks."
+  },
+  {
+    "id": "ai-2",
+    "domain": "artificial-intelligence-and-emerging-tech",
+    "title": "NLP and computer vision",
+    "content": "Natural Language Processing focuses on language understanding and generation, while computer vision focuses on interpreting images and video. Both domains rely on data quality, model selection, and evaluation metrics."
+  },
+  {
+    "id": "ai-3",
+    "domain": "artificial-intelligence-and-emerging-tech",
+    "title": "Machine learning training concepts",
+    "content": "Supervised learning uses labeled data; unsupervised learning finds patterns in unlabeled data. Regression predicts continuous values, classification predicts categories. Typical workflow: split data, train, validate, tune, and test."
+  },
+  {
+    "id": "ai-4",
+    "domain": "artificial-intelligence-and-emerging-tech",
+    "title": "Prompt engineering and AI productivity",
+    "content": "Effective prompts are specific about role, goal, context, constraints, and expected output format. Iterate prompts with examples and feedback to improve quality and consistency of AI responses."
+  },
+  {
+    "id": "ai-5",
+    "domain": "artificial-intelligence-and-emerging-tech",
+    "title": "Cybersecurity basics",
+    "content": "Use strong unique passwords, enable multi-factor authentication, and verify links before clicking to prevent phishing. Protect privacy by minimizing sensitive data sharing and keeping software updated."
+  },
+  {
+    "id": "acad-1",
+    "domain": "student-and-academic-domains",
+    "title": "College help topics",
+    "content": "College help can include admissions process guidance, department and course awareness, fee planning, and understanding campus and hostel rules. Confirm institution-specific details from official notices."
+  },
+  {
+    "id": "acad-2",
+    "domain": "student-and-academic-domains",
+    "title": "Study assistant best practices",
+    "content": "Strong study technique includes active recall, spaced repetition, focused sessions, and weekly planning. For exams, solve past questions, revise weak topics first, and keep concise summary notes."
+  },
+  {
+    "id": "acad-3",
+    "domain": "student-and-academic-domains",
+    "title": "Subject helper for math physics and CS theory",
+    "content": "For mathematics and physics, understand core definitions and practice derivations and numericals. For computer science theory, focus on core concepts, standard examples, and clear stepwise explanations."
+  },
+  {
+    "id": "career-1",
+    "domain": "career-and-professional-guidance",
+    "title": "Interview preparation",
+    "content": "Prepare for interviews with role-based technical topics, project explanations, and behavioral examples using STAR format. Practice concise introductions, common HR questions, and mock interview drills."
+  },
+  {
+    "id": "career-2",
+    "domain": "career-and-professional-guidance",
+    "title": "Resume and portfolio guidance",
+    "content": "A strong resume highlights measurable impact, relevant skills, and clear project outcomes. Portfolio quality improves with live demos, readable documentation, clean code structure, and role-aligned project selection."
+  },
+  {
+    "id": "career-3",
+    "domain": "career-and-professional-guidance",
+    "title": "Career growth guidance",
+    "content": "Choose career paths based on interest, strengths, and market demand. Build fundamentals, then specialize, contribute to projects, and seek internships for practical experience and networking."
+  },
+  {
+    "id": "health-1",
+    "domain": "health-and-lifestyle",
+    "title": "Health awareness basics",
+    "content": "Healthy lifestyle basics include regular physical activity, balanced nutrition, hydration, and sufficient sleep. Small consistent habits are usually more sustainable than extreme short-term routines."
+  },
+  {
+    "id": "health-2",
+    "domain": "health-and-lifestyle",
+    "title": "Mental wellness habits",
+    "content": "Mental wellness can improve through stress management, mindful breathing, sleep routines, and realistic planning. Seek professional help when stress or mood issues persist or affect daily functioning."
+  },
+  {
+    "id": "finance-1",
+    "domain": "finance-and-daily-life",
+    "title": "Personal finance basics",
+    "content": "Begin personal finance with budgeting, emergency savings, and tracking spending categories. Learn risk levels before investing and avoid decisions based only on trends or social media advice."
+  },
+  {
+    "id": "finance-2",
+    "domain": "finance-and-daily-life",
+    "title": "Digital payment safety",
+    "content": "For digital payment safety, verify recipients, use secure apps, never share OTPs, and monitor transaction alerts. Enable device lock and app-level authentication for extra protection."
+  },
+  {
+    "id": "finance-3",
+    "domain": "finance-and-daily-life",
+    "title": "Daily life productivity",
+    "content": "Daily organization improves with priority lists, time blocking, realistic goals, and review of completed tasks. Keep plans simple and repeatable to reduce mental load and increase consistency."
+  },
+  {
+    "id": "ent-1",
+    "domain": "entertainment-and-hobbies",
+    "title": "Gaming and setup guidance",
+    "content": "Gaming advice can include strategy planning, graphics setting optimization, and hardware maintenance for smoother performance. Focus on stable frame rates, thermal control, and ergonomic setup."
+  },
+  {
+    "id": "ent-2",
+    "domain": "entertainment-and-hobbies",
+    "title": "Movies shows and music suggestions",
+    "content": "Recommendations work best when based on user mood, genre preferences, and language choices. Suggest a small curated list first, then refine based on feedback."
+  },
+  {
+    "id": "travel-1",
+    "domain": "travel-and-local-guidance",
+    "title": "Travel assistant basics",
+    "content": "Travel planning includes packing checklists, budget planning, route options, and safety preparation. Keep digital copies of important documents and emergency contacts while traveling."
+  },
+  {
+    "id": "travel-2",
+    "domain": "travel-and-local-guidance",
+    "title": "Local guidance tips",
+    "content": "Local guidance may include nearby places, public transport tips, and food recommendations. Prefer verified local sources for timing, fares, and safety advisories."
+  }
+]
